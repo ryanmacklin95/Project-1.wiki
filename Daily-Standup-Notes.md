@@ -1,1 +1,11 @@
                                             ---9/3 Standup---
+
+Josh Cohen: Started planning out his part of project 1 and looked into creating an experience site.
+
+Ryan Macklin: Set up the repository for project 1 and took part in the conversation about project planning. Also looked through the experience site documentation to figure out how it all works.
+
+John Bush: Researched and planned out he was going to do his page and completed visualforce badge on trailhead. No real roadblocks other than trying to absorb all the information that was presented yesterday while also trying to start planning out how he will do the project.
+
+Bo Kang: Started on project 1, spent a lot of time browsing how to make an experience site, also started planning what will be displayed on her page and what functions it will have. Not really any roadblocks besides figuring out how the controllers were going to be used.
+
+Jordan Steltz: Planned out what he was going to do for his page
