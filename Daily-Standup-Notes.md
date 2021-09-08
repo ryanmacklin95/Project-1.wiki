@@ -17,3 +17,12 @@ Bo: Reviewed material for Admin Certification and QC
 Ryan: Planned visualforce pages, and took practice exams for Admin Certification
 Jordan: Planned Visual Force page layout  
 John: Studied for Tests today, and QC.
+
+
+
+---9/8 Standup---
+Josh: did the quiz and QC, tried to figure out issues with migrating data
+Jordan: Started creating menu page in HTML
+Bo: Started working with visual force after having QC and completing the quizzes
+John Did the quizzes and had QC,and continued work on the project
+Ryan: Had QC and did the Quizzes, and continued work on the project
