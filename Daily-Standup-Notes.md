@@ -34,4 +34,12 @@ Bo: Worked on VSF page. Roadblock wasn't able to follow Jared's example of stand
 Josh: Worked on VSF page. Roadblock is translating from HTML to Visual force. Took an Admin practice test.
 Ryan: Roadblock getting metadata to deploy. Worked on pages 
 Jordan:Worked on Visual force page. Road block was trying to figure out which javascript files to upload for turning animation.
-John:Worked on Metat data upload and visual force. Trying to figure out what he wants to put on the page.
+John:Worked on Meta data upload and visual force. Trying to figure out what he wants to put on the page.
+
+
+---9/9 Standup---
+Josh: Continued working on page. Finished Styling, needs to tweak location to accept restaurants from controller. took practice test for certification
+Bo: Continued working on page functionality, needs to figure out how to work with tables that have multiple products.
+Ryan: Worked on header and footer, Roadblocks: doesn't know what they want to do for homepage, based on layout constraints
+John: Worked on Customer support page. Practiced for certification
+Jordan: Continued working on functionality of menu page. Took a practice exam. Roadblock: Setting up controller.
