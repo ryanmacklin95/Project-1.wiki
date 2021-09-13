@@ -43,3 +43,11 @@ Bo: Continued working on page functionality, needs to figure out how to work wit
 Ryan: Worked on header and footer, Roadblocks: doesn't know what they want to do for homepage, based on layout constraints
 John: Worked on Customer support page. Practiced for certification
 Jordan: Continued working on functionality of menu page. Took a practice exam. Roadblock: Setting up controller.
+
+
+---9/13 Standup---
+Josh: Finished up project page Friday, studied for admin cert. exam over the weekend
+Bo: Finished up pages for the most part, need to finish testing + Roadblock: Current user issues
+Ryan: Worked on VF pages and studied for admin exam, as well as Tests + QC / Confident on last weeks topics for QC but concerned about past weeks' topics.
+John: Finished pages over the weekend, almost finished testing, had a roadblock with the apex select list as well as initializing my controller within testing class.
+Jordan: Finished menu page Sunday + studied for exams and cert. test
