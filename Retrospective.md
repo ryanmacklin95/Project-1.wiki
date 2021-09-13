@@ -5,7 +5,7 @@ Bo: Work on getting the visual force page created.
 
 Josh: Figure out how to get the metadata to the rest of the group.
 
-Ryan: Everything.
+Ryan: By the end of the week felt overwhelmed by how much info we had gone over, planned to take time over the weekend to let it sink in and relax.
 
 Jordan: writing the visualforce page and functionality.
 
