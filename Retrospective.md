@@ -10,3 +10,11 @@ Ryan: Everything.
 Jordan: writing the visualforce page and functionality.
 
 John the visualforce page and functionality.
+
+-- Retrospective Week 6 --
+
+Bo: Studied for admin cert and created Account Management page
+Josh: Completed store locator page, got in a lot of good studying for admin certification test. 
+Ryan: Created our header, footer, and Home VF pages, and studied for admin cert.
+Jordan: Completed Menu page + Studied for quizzes and cert.
+John: created customer support page and studied for QC + cert exam + tests
