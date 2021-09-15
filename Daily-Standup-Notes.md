@@ -93,3 +93,15 @@ Ryan: Finished pages, helped teammates with their issues
 John: Finished up testing, began to add styling + merged to branch
 
 Jordan: Finished pages, and tested controller.
+
+                                    ---9/14 Standup---
+
+Josh: 
+
+Bo: 
+
+Ryan: 
+
+John: 
+
+Jordan: 
