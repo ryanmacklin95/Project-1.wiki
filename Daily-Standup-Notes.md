@@ -11,7 +11,8 @@ Bo Kang: Started on project 1, spent a lot of time browsing how to make an exper
 Jordan Steltz: Planned out what he was going to do for his page
 
 
----9/7 Standup---
+                                        ---9/7 Standup---
+
 
 Josh: Worked on functionality
 
@@ -26,7 +27,8 @@ John: Studied for Tests today, and QC.
 
 
 
----9/8 Standup---
+                                        ---9/8 Standup---
+
 
 Josh: did the quiz and QC, tried to figure out issues with migrating data
 
@@ -40,8 +42,8 @@ Ryan: Had QC and did the Quizzes, and continued work on the project
 
 
 
+                                        ---9/9 Standup---
 
----9/9 Standup---
 
 Bo: Worked on VSF page. Roadblock wasn't able to follow Jared's example of standard controller pulling different object. Bo Also worked on Admin test.
 
@@ -54,8 +56,8 @@ Jordan:Worked on Visual force page. Road block was trying to figure out which ja
 John:Worked on Meta data upload and visual force. Trying to figure out what he wants to put on the page.
 
 
+                                        ---9/10 Standup---
 
----9/9 Standup---
 
 Josh: Continued working on page. Finished Styling, needs to tweak location to accept restaurants from controller. took practice test for certification
 
@@ -68,7 +70,7 @@ John: Worked on Customer support page. Practiced for certification
 Jordan: Continued working on functionality of menu page. Took a practice exam. Roadblock: Setting up controller.
 
 
----9/13 Standup---
+                                        ---9/13 Standup---
 
 Josh: Finished up project page Friday, studied for admin cert. exam over the weekend
 
