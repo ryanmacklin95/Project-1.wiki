@@ -86,7 +86,7 @@ Jordan: Finished menu page Sunday + studied for exams and cert. test
 
 Josh: 
 
-Bo: 
+Bo: Finished the pages and testing.
 
 Ryan: Finished pages, helped teammates with their issues
 
