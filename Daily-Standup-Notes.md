@@ -81,3 +81,15 @@ Ryan: Worked on VF pages and studied for admin exam, as well as Tests + QC / Con
 John: Finished pages over the weekend, almost finished testing, had a roadblock with the apex select list as well as initializing my controller within testing class.
 
 Jordan: Finished menu page Sunday + studied for exams and cert. test
+
+                                        ---9/14 Standup---
+
+Josh: 
+
+Bo: 
+
+Ryan: Finished pages, helped teammates with their issues
+
+John: 
+
+Jordan: 
