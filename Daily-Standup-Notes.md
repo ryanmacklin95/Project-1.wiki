@@ -84,7 +84,7 @@ Jordan: Finished menu page Sunday + studied for exams and cert. test
 
                                         ---9/14 Standup---
 
-Josh: 
+Josh: Worked on getting a manifest for the final project 1 to deploy to the site
 
 Bo: Finished the pages and testing.
 
