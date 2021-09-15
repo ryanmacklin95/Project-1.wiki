@@ -92,4 +92,4 @@ Ryan: Finished pages, helped teammates with their issues
 
 John: 
 
-Jordan: 
+Jordan: Finished pages, and tested controller.
