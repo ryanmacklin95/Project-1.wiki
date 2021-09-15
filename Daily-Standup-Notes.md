@@ -94,7 +94,7 @@ John: Finished up testing, began to add styling + merged to branch
 
 Jordan: Finished pages, and tested controller.
 
-                                    ---9/15 Standup---
+                                         ---9/15 Standup---
 
 Josh: 
 
