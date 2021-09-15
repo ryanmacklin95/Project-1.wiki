@@ -12,42 +12,70 @@ Jordan Steltz: Planned out what he was going to do for his page
 
 
 ---9/7 Standup---
+
 Josh: Worked on functionality
+
 Bo: Reviewed material for Admin Certification and QC
+
 Ryan: Planned visualforce pages, and took practice exams for Admin Certification
+
 Jordan: Planned Visual Force page layout  
+
 John: Studied for Tests today, and QC.
 
 
 
+
 ---9/8 Standup---
+
 Josh: did the quiz and QC, tried to figure out issues with migrating data
+
 Jordan: Started creating menu page in HTML
+
 Bo: Started working with visual force after having QC and completing the quizzes
+
 John Did the quizzes and had QC,and continued work on the project
+
 Ryan: Had QC and did the Quizzes, and continued work on the project
 
 
 
+
 ---9/9 Standup---
+
 Bo: Worked on VSF page. Roadblock wasn't able to follow Jared's example of standard controller pulling different object. Bo Also worked on Admin test.
+
 Josh: Worked on VSF page. Roadblock is translating from HTML to Visual force. Took an Admin practice test.
+
 Ryan: Roadblock getting metadata to deploy. Worked on pages 
+
 Jordan:Worked on Visual force page. Road block was trying to figure out which javascript files to upload for turning animation.
+
 John:Worked on Meta data upload and visual force. Trying to figure out what he wants to put on the page.
 
 
+
 ---9/9 Standup---
+
 Josh: Continued working on page. Finished Styling, needs to tweak location to accept restaurants from controller. took practice test for certification
+
 Bo: Continued working on page functionality, needs to figure out how to work with tables that have multiple products.
+
 Ryan: Worked on header and footer, Roadblocks: doesn't know what they want to do for homepage, based on layout constraints
+
 John: Worked on Customer support page. Practiced for certification
+
 Jordan: Continued working on functionality of menu page. Took a practice exam. Roadblock: Setting up controller.
 
 
 ---9/13 Standup---
+
 Josh: Finished up project page Friday, studied for admin cert. exam over the weekend
+
 Bo: Finished up pages for the most part, need to finish testing + Roadblock: Current user issues
+
 Ryan: Worked on VF pages and studied for admin exam, as well as Tests + QC / Confident on last weeks topics for QC but concerned about past weeks' topics.
+
 John: Finished pages over the weekend, almost finished testing, had a roadblock with the apex select list as well as initializing my controller within testing class.
+
 Jordan: Finished menu page Sunday + studied for exams and cert. test
