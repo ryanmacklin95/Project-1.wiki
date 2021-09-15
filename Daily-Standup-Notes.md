@@ -96,12 +96,12 @@ Jordan: Finished pages, and tested controller.
 
                                          ---9/15 Standup---
 
-Josh: 
+Josh: worked on trying to figure out the manifest, collaborated with everyone to get the site up and troubleshot the errors we were getting
 
-Bo: 
+Bo: worked on finishing page and testing, practiced testing the manifest and deploying to a fresh org, recreated the site in the new org Roadblock: after importing the pages and setting up the site things were difficult to fix.
 
-Ryan: 
+Ryan: worked on the manifest, setting up and troubleshooting the site Roadblocks: finding everything the manifest needs to successfully run
 
-John: 
+John: finished his page, worked on presentation and troubleshooting 
 
-Jordan: 
+Jordan: Merged changes on github, finished testing Roadblocks: learning how to push and merge on github
